@@ -1,6 +1,7 @@
 # package src/pkg archives, downloaded sources
 *.tar*
 *.tgz
+*.gz
 *.zip
 
 # signed sources
